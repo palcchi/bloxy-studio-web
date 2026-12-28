@@ -1,0 +1,11 @@
+{
+  "name": "Bloxy Studio",
+  "short_name": "Bloxy Studio",
+  "description": "Independent R6 animation, VFX and camera editor",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202225",
+  "theme_color": "#202225",
+  "icons": [{ "src": "./bloxy.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
